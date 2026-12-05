@@ -1,2 +1,7 @@
 ErrorDocument 404 /404.html
 DirectoryIndex index.html
+
+# /artistas/plinio/ saiu do ar em 05/12/2026 e tinha trafego medido no Search
+# Console (66 impressoes, 1 clique, posicao 6,03). Sem 301 vira 404 para quem
+# vem do Google. Aponta para a lista de artistas, que e o conteudo equivalente.
+RedirectMatch 301 ^/artistas/plinio/?$ /artistas/
