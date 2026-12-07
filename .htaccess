@@ -1,3 +1,9 @@
+# Versao com www vira a versao sem www (301), para o site ter um endereco so.
+# Autorizado pelo Lucas em 07/12/2026.
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.vidalstudiotattoo\.com\.br$ [NC]
+RewriteRule ^(.*)$ https://vidalstudiotattoo.com.br/$1 [R=301,L]
+
 ErrorDocument 404 /404.html
 DirectoryIndex index.html
 
