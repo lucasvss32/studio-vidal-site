@@ -4,5 +4,10 @@ RewriteEngine On
 RewriteCond %{HTTP_HOST} ^www\.vidalstudiotattoo\.com\.br$ [NC]
 RewriteRule ^(.*)$ https://vidalstudiotattoo.com.br/$1 [R=301,L]
 
+# Catalogo de joias fora do ar enquanto os precos mudam (pedido do Lucas, 30/12/2026).
+# 302 = temporario: quem tem o link cai na pagina de piercing e o Google guarda o endereco.
+# Para religar: apagar estas linhas (ver rascunhos/catalogo-fora-do-ar/LEIA-ME.md).
+RewriteRule ^catalogo-de-piercing(/.*)?$ https://vidalstudiotattoo.com.br/piercing-aracatuba/ [R=302,L]
+
 ErrorDocument 404 /404.html
 DirectoryIndex index.html
